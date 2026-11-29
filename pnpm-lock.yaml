@@ -312,6 +312,9 @@ importers:
       vitest:
         specifier: catalog:vitest
         version: 5.1.1(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-istanbul@5.1.1)(@vitest/ui@5.1.1)(happy-dom@21.0.4)(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@8.3.8(@types/node@25.9.9)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      wrangler:
+        specifier: 4.123.0
+        version: 4.123.0(@types/node@25.9.9)
 
   docs:
     dependencies:
