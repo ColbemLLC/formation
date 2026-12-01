@@ -11,3 +11,5 @@ content/_generated/**
 !content/_generated/**/.gitkeep
 .docs-sync-tmp/
 .vercel
+.open-next
+.wrangler

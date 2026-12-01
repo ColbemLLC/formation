@@ -85,3 +85,10 @@ Do not rely on `.env` files being present in deployment builds. Rotate any
 database or authentication secrets that may have been committed or pasted into
 a log, then add replacement values through the hosting provider's secret
 manager.
+
+### Cloudflare Workers
+
+The docs app uses the OpenNext Cloudflare adapter. In Cloudflare Workers Builds,
+set the build command to `pnpm --dir docs cf:build` and the deploy command to
+`pnpm --dir docs cf:deploy`. Add the environment variables above as Worker
+build secrets and runtime secrets.

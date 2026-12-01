@@ -54,6 +54,6 @@
     "turbo": "^2.9.18",
     "typescript": "catalog:",
     "vitest": "catalog:vitest",
-    "wrangler": "4.123.0"
+    "wrangler": "4.169.0"
   }
 }
