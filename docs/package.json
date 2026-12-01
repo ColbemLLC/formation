@@ -10,7 +10,7 @@
     "prebuild": "pnpm sync-versions",
     "build": "next build",
     "postbuild": "pnpm sync-typesense",
-    "cf:build": "pnpm sync-versions && opennextjs-cloudflare build",
+    "cf:build": "pnpm --filter docs... build && opennextjs-cloudflare build --skipNextBuild",
     "cf:preview": "pnpm cf:build && opennextjs-cloudflare preview",
     "cf:deploy": "opennextjs-cloudflare deploy",
     "start": "next start",
