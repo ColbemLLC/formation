@@ -9,8 +9,7 @@ import { docsVersions } from "../lib/docs-versions.ts";
 const packageMetadataSchema = z.object({ version: z.string() });
 
 const repo =
-	process.env.DOCS_SYNC_REPO ??
-	"https://github.com/better-auth/better-auth.git";
+	process.env.DOCS_SYNC_REPO ?? "https://github.com/ColbemLLC/formation.git";
 const docsRoot = fileURLToPath(new URL("..", import.meta.url));
 const repositoryRoot = dirname(docsRoot);
 const remotePath = "docs/content/docs";

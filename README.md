@@ -1,6 +1,6 @@
 <div align="center">
 
-  # Colbe
+  <img src="https://raw.githubusercontent.com/ColbemLLC/.github/main/profile/banner-dark.png" alt="Colbe" width="100%" />
 
   [![GitHub stars](https://img.shields.io/github/stars/ColbemLLC/Stale?style=flat&colorA=000000&colorB=000000)](https://github.com/ColbemLLC/Stale/stargazers)
 

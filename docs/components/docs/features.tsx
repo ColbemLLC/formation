@@ -25,41 +25,40 @@ export function Features() {
 
 const grid = [
 	{
-		title: "Framework Agnostic",
-		description: "Support for most popular frameworks",
+		title: "Community",
+		description: "Create a community, invite members, and make it yours",
 	},
 	{
-		title: "Email & Password",
-		description:
-			"Built-in support for secure email and password authentication",
+		title: "Quick Start",
+		description: "Register with just an email, then finish setup in onboarding",
 	},
 	{
 		title: "Account & Session Management",
-		description: "Manage user accounts and sessions with ease",
+		description: "Manage accounts and sessions securely at colbe.cc/app",
 	},
 	{
-		title: "Built-In Rate Limiter",
-		description: "Built-in rate limiter with custom rules",
+		title: "Native Windows Editor",
+		description: "A native desktop editor built to work with your community",
 	},
 	{
-		title: "Automatic Database Management",
-		description: "Automatic database management and migrations",
+		title: "Channels",
+		description: "Keep every topic in its own place",
 	},
 	{
-		title: "Social Sign-on",
-		description: "Multiple social sign-on providers",
+		title: "Direct Messages",
+		description: "Talk one-on-one, away from the main channels",
 	},
 	{
-		title: "Organization & Access Control",
-		description: "Manage organizations and access control",
+		title: "Owners & Admins",
+		description: "Run your community with roles that fit how you organize",
 	},
 	{
-		title: "Two Factor Authentication",
-		description: "Secure your users with two factor authentication",
+		title: "Announcements",
+		description: "Owners and admins can post to the whole community",
 	},
 	{
-		title: "Plugin Ecosystem",
-		description: "Even more capabilities with plugins",
+		title: "Documentation",
+		description: "Guides for managing your account as the platform grows",
 	},
 ];
 

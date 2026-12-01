@@ -2,13 +2,11 @@
 
 ### Reporting a Vulnerability
 
-If you believe you’ve found a security vulnerability, please follow these steps:
+If you believe you've found a security vulnerability, please follow these steps:
 
 1. Do not disclose the vulnerability publicly until it has been addressed by our
    team.
-2. Report the vulnerability through one of the following channels:
-    * GitHub: [Security Advisories](https://github.com/better-auth/better-auth/security/advisories/new)
-    * Email: [security@better-auth.com](mailto:security@better-auth.com)
+2. Report the vulnerability through GitHub: [Security Advisories](https://github.com/ColbemLLC/Stale/security/advisories/new)
 
    Include:
     * A description of the vulnerability
@@ -23,10 +21,10 @@ If you believe you’ve found a security vulnerability, please follow these step
 
 If the issue is confirmed, we will release a patch as soon as possible.
 Once a patch is released, we will disclose the issue publicly.
-If 90 days has elapsed and we still don’t have a fix, we will disclose the issue
+If 90 days have elapsed and we still don't have a fix, we will disclose the issue
 publicly.
 
 ## Supported Versions
 
-We only support the latest version of Better Auth.
+We only support the latest version of Colbe.
 Older versions are not supported.
