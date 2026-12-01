@@ -53,7 +53,10 @@ export default function LoginClient() {
 	const [error, setError] = useState("");
 
 	const onSocial = (provider: "google" | "apple" | "github") =>
-		authClient.signIn.social({ provider, callbackURL: APP_BASE_URL });
+		authClient.signIn.social({
+			provider,
+			callbackURL: APP_BASE_URL,
+		});
 
 	const onSubmit = async (e: React.FormEvent) => {
 		e.preventDefault();

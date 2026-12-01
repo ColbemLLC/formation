@@ -28,12 +28,6 @@ const nextConfig = {
 	},
 	async redirects() {
 		return [
-			// Infrastructure backwards compatibility redirects
-			{
-				source: "/app/:path*",
-				destination: "https://app.colbe.cc",
-				permanent: true,
-			},
 			{
 				source: "/docs",
 				destination: "/docs/introduction",
