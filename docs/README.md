@@ -70,3 +70,18 @@ pnpm build        # Production build
 pnpm start        # Serve production build
 pnpm lint:fix     # Lint & auto-fix with Biome
 ```
+
+## Deployment environment
+
+Configure these variables in the deployment environment for authentication and
+database-backed features:
+
+```dotenv
+TURSO_DATABASE_URL=libsql://your-database.turso.io
+TURSO_AUTH_TOKEN=your-turso-auth-token
+```
+
+Do not rely on `.env` files being present in deployment builds. Rotate any
+database or authentication secrets that may have been committed or pasted into
+a log, then add replacement values through the hosting provider's secret
+manager.
